@@ -1,0 +1,5 @@
+c_http_server
+c_http_server.exe
+*.o
+server.log
+server.err

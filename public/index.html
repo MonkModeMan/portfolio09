@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C HTTP Server Portfolio</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">C Language Portfolio</p>
+      <h1>HTTP Server</h1>
+      <p class="lead">
+        C言語で実装した簡易HTTPサーバーです。ソケット通信、HTTPリクエスト解析、
+        静的ファイル配信、ステータスコード返却を確認できます。
+      </p>
+    </section>
+
+    <section class="grid" aria-label="features">
+      <article>
+        <span>01</span>
+        <h2>Socket</h2>
+        <p>TCPソケットを作成し、ブラウザからの接続を受け付けます。</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>HTTP Parse</h2>
+        <p>リクエスト行からメソッドとパスを読み取り、GETのみ処理します。</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Static Files</h2>
+        <p>publicディレクトリ内のHTMLやCSSをレスポンスとして返します。</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
