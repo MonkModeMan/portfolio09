@@ -70,6 +70,35 @@ Windowsの場合:
 http://localhost:8090
 ```
 
+## Windowsで自動起動する方法
+
+PC再起動後も表示できるようにするには、Windowsのタスクスケジューラにログオン時起動を登録します。
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\install_autostart.ps1 -StartNow
+```
+
+登録されるタスク名:
+
+```text
+Portfolio09-C-HTTP-Server
+```
+
+タスクスケジューラへの登録権限がない環境では、代わりにWindowsのスタートアップフォルダへ起動用 `.cmd` を作成します。
+どちらの場合も、Windowsログオン時にHTTPサーバーが起動します。
+
+この設定により、Windowsログオン時に以下が自動実行されます。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts\start_server.ps1 -Port 8090
+```
+
+自動起動を解除する場合:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\uninstall_autostart.ps1
+```
+
 ## 実行ログ例
 
 ```text
